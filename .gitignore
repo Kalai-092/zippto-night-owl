@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.db
+reports/q12_customer_level_results.csv
+data/cleaned/experiment_customer_economics.csv
+data/raw/customers.csv
+data/raw/orders.csv
+data/raw/experiment_assignment.csv
+data/cleaned/clean_orders.csv
+data/cleaned/clean_refunds.csv

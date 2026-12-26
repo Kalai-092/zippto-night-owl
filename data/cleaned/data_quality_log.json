@@ -1,0 +1,22 @@
+[
+    {
+        "step": "Raw data loaded",
+        "rows": 340249
+    },
+    {
+        "step": "Duplicate rows removed",
+        "rows": 3702
+    },
+    {
+        "step": "Delivered non-test orders retained",
+        "rows": 316981
+    },
+    {
+        "step": "Refund records retained separately",
+        "rows": 10005
+    },
+    {
+        "step": "UTC timestamp rows identified",
+        "rows": 102224
+    }
+]
